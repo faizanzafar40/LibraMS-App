@@ -1,0 +1,28 @@
+# Build output
+/librams
+/librams.exe
+*.exe
+*.o
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.lib
+
+# Visual Studio
+.vs/
+[Dd]ebug/
+[Rr]elease/
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.VC.db
+*.tlog
+*.log
+
+# Runtime data files (created by the app at first run)
+Record.dat
+test.dat
+password.dat
